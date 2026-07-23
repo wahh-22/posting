@@ -145,14 +145,14 @@ class Settings(BaseSettings):
     using the `${VARIABLE_NAME}` syntax. When disabled, you are restricted to variables
     defined in any `.env` files explicitly supplied via the `--env` option."""
 
-    watch_env_files: bool = Field(default=True)
-    """If enabled, automatically reload environment files when they change."""
+    watch_env_files: bool = Field(default=False)
+    """Retained for configuration compatibility; file watching is unavailable in Termux."""
 
-    watch_collection_files: bool = Field(default=True)
-    """If enabled, automatically reload collection files when they change."""
+    watch_collection_files: bool = Field(default=False)
+    """Retained for configuration compatibility; file watching is unavailable in Termux."""
 
-    watch_themes: bool = Field(default=True)
-    """If enabled, automatically reload themes in the theme directory when they change on disk."""
+    watch_themes: bool = Field(default=False)
+    """Retained for configuration compatibility; file watching is unavailable in Termux."""
 
     text_input: TextInputSettings = Field(default_factory=TextInputSettings)
     """General configuration for inputs and text area widgets."""

@@ -1,7 +1,7 @@
 [project]
-name = "posting"
+name = "posting-termux"
 version = "2.10.0"
-description = "The modern API client that lives in your terminal."
+description = "The modern API client that lives in your terminal, adapted for Termux."
 authors = [
     { name = "Darren Burns", email = "darrenb900@gmail.com" }
 ]
@@ -17,9 +17,7 @@ dependencies = [
     "pyyaml>=6.0.2,<7.0.0",
     "pydantic-settings>=2.4.0,<3.0.0",
     "python-dotenv>=1.0.1,<2.0.0",
-    # pinned intentionally
-    "watchfiles>=0.24.0",
-    "textual[syntax]==6.1.0",
+    "textual==6.1.0",
     "textual-autocomplete==4.0.6",
 ]
 readme = "README.md"
@@ -37,10 +35,10 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/darrenburns/posting"
-Repository = "https://github.com/darrenburns/posting"
-Issues = "https://github.com/darrenburns/posting/issues"
-Documentation = "https://github.com/darrenburns/posting/blob/main/README.md"
+Homepage = "https://github.com/wahh-22/posting"
+Repository = "https://github.com/wahh-22/posting"
+Issues = "https://github.com/wahh-22/posting/issues"
+Documentation = "https://github.com/wahh-22/posting/blob/main/README.md"
 
 [build-system]
 requires = ["hatchling"]

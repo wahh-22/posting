@@ -49,6 +49,22 @@ Homebrew and NixOS are not officially supported at the moment.
 
 If you'd prefer to use `pipx`, that works too: `pipx install posting`.
 
+### Termux
+
+This fork removes file watching and Textual's optional syntax grammars so it
+can run on Termux without dependencies that do not publish Android wheels.
+Environment files, collection scripts, and themes are loaded at startup;
+restart Posting after changing them. Response syntax highlighting is also
+unavailable.
+
+```bash
+pkg install python
+python -m venv ~/.local/share/posting-termux
+~/.local/share/posting-termux/bin/pip install \
+  "git+https://github.com/wahh-22/posting.git"
+~/.local/share/posting-termux/bin/posting
+```
+
 ## Contributing
 
 Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines, information on setting up your development environment, and running tests.

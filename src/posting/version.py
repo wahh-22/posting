@@ -1,3 +1,3 @@
 from importlib.metadata import version
 
-VERSION = version("posting")
+VERSION = version("posting-termux")

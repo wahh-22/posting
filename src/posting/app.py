@@ -1441,14 +1441,8 @@ class Posting(App[None], inherit_bindings=False):
 
         self.spacing = self.settings.spacing
 
-        if self.settings.watch_env_files:
-            self.watch_environment_files()
-
-        if self.settings.watch_collection_files:
-            self.watch_collection_files()
-
-        if self.settings.watch_themes:
-            self.watch_themes()
+        # The Termux package deliberately omits watchfiles because it requires
+        # a Rust extension that is not portable to Android.
 
     def get_default_screen(self) -> MainScreen:
         self.main_screen = MainScreen(
