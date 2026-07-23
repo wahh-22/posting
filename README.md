@@ -58,7 +58,7 @@ restart Posting after changing them. Response syntax highlighting is also
 unavailable.
 
 ```bash
-pkg install python
+pkg install python rust
 python -m venv ~/.local/share/posting-termux
 ~/.local/share/posting-termux/bin/pip install \
   "git+https://github.com/wahh-22/posting.git"
